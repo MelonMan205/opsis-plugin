@@ -1,0 +1,11 @@
+{
+  "name": "opsis",
+  "owner": { "name": "Opsis", "email": "support@opsis.app" },
+  "plugins": [
+    {
+      "name": "opsis",
+      "source": "./",
+      "description": "Your work from Opsis, for your agent: what is in progress, the tasks waiting on you with what is prepared for each, your goals, meeting notes, and the email, thread or ticket behind a task. When you ask, it can add a task, mark one done or save a decision."
+    }
+  ]
+}

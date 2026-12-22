@@ -1,0 +1,10 @@
+{
+  "name": "opsis",
+  "description": "Your work from Opsis, for your agent: what is in progress, the tasks waiting on you with what is prepared for each, your goals, meeting notes, and the email, thread or ticket behind a task. When you ask, it can add a task, mark one done or save a decision.",
+  "version": "1.1.0",
+  "author": { "name": "Opsis", "email": "support@opsis.app" },
+  "homepage": "https://opsis.app",
+  "license": "MIT",
+  "keywords": ["opsis", "work", "tasks", "goals", "meetings", "context", "productivity"],
+  "logo": "assets/logo.svg"
+}
