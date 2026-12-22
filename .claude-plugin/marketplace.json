@@ -1,5 +1,6 @@
 {
   "name": "opsis",
+  "description": "The Opsis plugin: your tasks, meetings, people and work in progress, for your agent.",
   "owner": { "name": "Opsis", "email": "support@opsis.app" },
   "plugins": [
     {

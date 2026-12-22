@@ -4,6 +4,7 @@
   "version": "1.1.0",
   "author": { "name": "Opsis", "email": "support@opsis.app" },
   "homepage": "https://opsis.app",
+  "repository": "https://github.com/MelonMan205/opsis-plugin",
   "license": "MIT",
   "keywords": ["opsis", "work", "tasks", "goals", "meetings", "context", "productivity"],
   "logo": "assets/logo.svg"
